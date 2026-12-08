@@ -53,7 +53,7 @@ const TokenPage: React.FC = () => {
     <div className="App">
       <div className={`token-page ${isHydrated && !isMobile && !devSidebarCollapsed ? 'with-sidebar-expanded' : ''} ${isHydrated && !isMobile && devSidebarCollapsed ? 'with-sidebar-collapsed' : ''}`}>
       <div className="token-container">
-        <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
+        <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading, 'the claim that calendar revenue can be securitized and calendar shares traded on the $BCAL exchange is struck through in the app subtitle (marked [A4], linking here) and has been rewritten or removed in the page descriptions, the "Issue Calendar Shares" menu item and the "What\'s New" pop-up.']} />
         {/* Hero Section */}
         <section className="token-hero">
           <h1><span style={{color: '#ffffff'}}>The</span> Bitcoin Calendar <span style={{color: '#ffffff'}}>Token</span></h1>
