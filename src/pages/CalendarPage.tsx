@@ -144,7 +144,7 @@ const CalendarPage: React.FC<CalendarPageProps> = ({ devSidebarCollapsed = false
             />
             <span style={{color: '#8b5cf6'}}>Bitcoin</span> Calendar
           </h1>
-          <p className="app-subtitle">Mint your calendar on the blockchain, charge for access, securitize its revenue flow and trade calendar shares on the $BCAL exchange</p>
+          <p className="app-subtitle">Mint your calendar on the blockchain, charge for access, <del>securitize its revenue flow and trade calendar shares on the $BCAL exchange</del> <sup style={{ fontSize: '0.75em', marginLeft: 2 }}><a href="/token#amendment-4" style={{ color: '#d4a017', textDecoration: 'none' }}>[A4]</a></sup></p>
         </div>
         
         {/* User info (top right) */}
